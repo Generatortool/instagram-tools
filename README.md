@@ -64,6 +64,10 @@ A curated list of the best free tools to enhance your Instagram experience. Thes
 - **Use:** Schedule and automate Instagram posts and Stories. Buffer provides a straightforward scheduling interface and advanced analytics to help you plan and track the success of your Instagram content.
 - **Link:** [Buffer](https://buffer.com)
 
+### 16. **Sofia Instagram Character Counter**
+- **Use:** Paste a draft caption to check its length against the 2,200-character limit before posting. No sign-in required.
+- **Link:** [Sofia Instagram Character Counter](https://www.sofia-post.com/en/tools/character-counter/instagram)
+
 ## 📢 Contribute
 Feel free to submit new tools via pull requests or raise issues for updates. We welcome contributions to keep this list comprehensive and up-to-date for all Instagram enthusiasts.
 
